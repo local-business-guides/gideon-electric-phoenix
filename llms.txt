@@ -27,6 +27,7 @@
 - [Electrician Close to Me Phoenix Homeowners Can Call](https://local-business-guides.github.io/gideon-electric-phoenix/electrician-close-to-me-phoenix/): Need an electrician close to me Phoenix? Get help with repairs, lighting, and upgrades from a local team. Call Gideon Electric to discuss your needs.
 
 ## Newsroom
+- [Phoenix Homeowners Get Affordable Electrical Service Advice From Gideon Electric](https://local-business-guides.github.io/gideon-electric-phoenix/news/2026-12-01-phoenix-homeowners-get-affordable-electrical/): Gideon Electric's new guide on affordable electrical service in Phoenix is available as a website article, YouTube video, podcast and SoundCloud audio. (2026-12-01)
 - [Phoenix Residents Can Use Gideon Electric's New Guide to Compare Electricians](https://local-business-guides.github.io/gideon-electric-phoenix/news/2026-12-01-phoenix-residents-can-use-gideon-electric-s-new/): Gideon Electric has released a Phoenix-area guide about choosing a top rated electrician, with a video, podcast episode and SoundCloud audio version. (2026-12-01)
 - [Gideon Electric Shares Phoenix Guide for Finding Electrical Help](https://local-business-guides.github.io/gideon-electric-phoenix/news/2026-11-24-gideon-electric-shares-phoenix-guide-for-finding/): Gideon Electric has released a guide for Phoenix residents searching for a nearby electrician, with versions on its website, YouTube, podcast and SoundCloud. (2026-11-24)
 - [Gideon Electric Publishes Guide to Best Electrician AZ in Phoenix](https://local-business-guides.github.io/gideon-electric-phoenix/news/2026-11-14-gideon-electric-publishes-guide-to-best/): Gideon Electric has published a Phoenix-area electrician guide, with a video, podcast episode and audio version available on several platforms. (2026-11-14)
@@ -41,4 +42,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/gideon-electric-phoenix/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/gideon-electric-phoenix/news/rss.xml)
-- [Main resource site](https://gideon-electric-phoenix.localbusinesses1.chatgpt.site)
+- [Main resource site](https://gideon-electric-phoenix.localbusinesses1.chatgpt.site/news/2026-12-01-new-gideon-electric-guide-gives-phoenix-residents-a-starting/)
